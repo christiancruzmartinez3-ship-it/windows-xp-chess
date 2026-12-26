@@ -6,21 +6,21 @@ A Windows XP-themed chess game.
 
 [Download the game ZIP](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.zip).
 
-The ZIP contains the game file, `index.html`. Extract the ZIP first, then open that file in a web browser.
+Extract the ZIP, then open `index.html` in a web browser.
 
-### Windows
-1. Click **Download the game ZIP** above and save `windows-xp-chess.zip`.
-2. Open your **Downloads** folder, right-click the ZIP, and choose **Extract All**.
-3. Open the extracted folder and double-click `index.html`. If asked, choose Edge, Chrome, or Firefox.
+- **Windows:** In Downloads, right-click the ZIP and choose **Extract All**. Open the extracted folder and double-click `index.html`.
+- **macOS:** In Downloads, double-click the ZIP to extract it. Open the extracted folder, then open `index.html` in Safari, Chrome, or Firefox.
+- **Linux:** Right-click the ZIP and choose **Extract Here** or **Extract**. Open `index.html` in a browser.
 
-### macOS
-1. Download the ZIP above.
-2. Open **Downloads** and double-click `windows-xp-chess.zip` to extract it.
-3. Open the extracted folder and double-click `index.html`; choose Safari, Chrome, or Firefox if prompted.
+## Burn it to a CD, DVD, or Blu-ray disc
 
-### Linux
-1. Download the ZIP above.
-2. In **Downloads**, right-click `windows-xp-chess.zip` and choose **Extract Here** or **Extract**.
-3. Open the extracted folder and open `index.html` in Firefox or another browser.
+[Download the disc image (ISO)](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.iso). This is a **data disc image**, not a bootable disc. The game is small enough to fit on a CD; DVD and Blu-ray discs also work.
 
-Use a desktop or laptop for the best experience. You do not need to install the game.
+1. Insert a blank recordable disc into a computer with a CD/DVD/Blu-ray burner.
+2. Burn the ISO as a **disc image** (do not copy the `.iso` file onto a data disc, and do not choose audio-CD mode):
+   - **Windows:** Right-click the ISO and choose **Burn disc image**. Select the burner and click **Burn**.
+   - **macOS:** Open **Disk Utility**, choose **Images > Burn**, select the ISO, and click **Burn**.
+   - **Linux:** Use the **Burn Image** option in Brasero, K3b, GNOME Disks, or similar software.
+3. When burning finishes, open the disc in your computer's file manager and open `index.html` in a web browser.
+
+You need a computer with an optical drive (or an external USB drive). A regular DVD or Blu-ray player cannot run an HTML game from the disc.
