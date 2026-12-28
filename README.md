@@ -1,28 +1,17 @@
 # Windows XP Chess
 
-A Windows XP-themed chess game.
+Choose how you want to play:
 
-## Download and play
+- **USB drive:** [Download the USB package](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess-usb.zip). Extract it, copy the **Windows XP Chess** folder to your USB drive, then on the computer where you want to play open that folder and open `index.html` in a browser. Keep the USB drive connected while playing.
+- **CD, DVD, or Blu-ray:** [Download the disc image (ISO)](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.iso), then burn it as a **disc image** to a blank CD-R, DVD-R, or BD-R. After burning, open the disc on a computer and open `index.html` in a browser.
+- **Download to your computer:** [Download the regular ZIP](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.zip), extract it, and open `index.html` in a browser.
 
-[Download the game ZIP](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.zip).
+## Burning the disc image
 
-Extract the ZIP, then open `index.html` in a web browser.
+Do not copy the `.iso` file onto the disc as a regular file, and do not choose audio-CD mode.
 
-- **Windows:** In Downloads, right-click the ZIP and choose **Extract All**. Open the extracted folder and double-click `index.html`.
-- **macOS:** In Downloads, double-click the ZIP to extract it. Open the extracted folder, then open `index.html` in Safari, Chrome, or Firefox.
-- **Linux:** Right-click the ZIP and choose **Extract Here** or **Extract**. Open `index.html` in a browser.
+- **Windows:** Right-click the ISO and choose **Burn disc image**. Select your burner and click **Burn**.
+- **macOS:** Open **Disk Utility**, choose **Images > Burn**, select the ISO, and click **Burn**.
+- **Linux:** Choose **Burn Image** in Brasero, K3b, GNOME Disks, or similar software.
 
-## Burn it to CD, DVD, or Blu-ray
-
-[Download the disc image (ISO)](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.iso). The image contains ISO 9660 and UDF filesystems for compatibility with CD, DVD, and Blu-ray data discs. It fits on a CD, so the same ISO can be burned to CD-R, DVD-R, or BD-R (or rewritable media).
-
-This is a **data disc**, not a bootable game disc. Burning it does not make a factory-pressed CD-ROM, DVD-ROM, or BD-ROM: writable discs are labeled CD-R/DVD-R/BD-R, though a computer reads them as optical data discs. Factory-pressed ROM discs require professional disc mastering and manufacturing.
-
-1. Insert a blank recordable disc into a computer with a CD/DVD/Blu-ray burner.
-2. Burn the ISO as a **disc image** (do not copy the `.iso` file onto a data disc or choose audio-CD mode):
-   - **Windows:** Right-click the ISO and choose **Burn disc image**. Select the burner and click **Burn**.
-   - **macOS:** Open **Disk Utility**, choose **Images > Burn**, select the ISO, and click **Burn**.
-   - **Linux:** Use the **Burn Image** option in Brasero, K3b, GNOME Disks, or similar software.
-3. When burning finishes, open the disc in a computer's file manager and open `index.html` from the disc in a web browser.
-
-You need a computer with a compatible optical drive (or external USB drive). A regular DVD or Blu-ray player cannot run an HTML game from the disc.
+The ISO contains ISO 9660 and UDF filesystems, is small enough for a CD, and can also be burned to DVD or Blu-ray. These are data discs, not bootable game discs. A burned disc is recordable media (CD-R/DVD-R/BD-R), not a factory-pressed ROM. USB drives and discs store the files; a computer with a web browser is needed to play. A regular DVD/Blu-ray player cannot run this HTML game.
