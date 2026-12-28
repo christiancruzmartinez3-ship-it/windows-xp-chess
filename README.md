@@ -1,8 +1,8 @@
-# Windows XP Chess
+# Windows Chess Club
 
 Choose how you want to play:
 
-- **USB drive:** [Download the USB package](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess-usb.zip). Extract it, copy the **Windows XP Chess** folder to your USB drive, then on the computer where you want to play open that folder and open `index.html` in a browser. Keep the USB drive connected while playing.
+- **USB drive:** [Download the USB package](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess-usb.zip). Extract it, copy the **Windows Chess Club** folder to your USB drive, then on the computer where you want to play open that folder and open `index.html` in a browser. Keep the USB drive connected while playing.
 - **CD, DVD, or Blu-ray:** [Download the disc image (ISO)](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.iso), then burn it as a **disc image** to a blank CD-R, DVD-R, or BD-R. After burning, open the disc on a computer and open `index.html` in a browser.
 - **Download to your computer:** [Download the regular ZIP](https://github.com/christiancruzmartinez3-ship-it/windows-xp-chess/releases/latest/download/windows-xp-chess.zip), extract it, and open `index.html` in a browser.
 
